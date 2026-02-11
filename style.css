@@ -1,0 +1,194 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f4f6f8;
+  color: #333;
+}
+
+/* Layout */
+.layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 260px;
+  background: #ffffff;
+  padding: 30px 20px;
+  text-align: center;
+  border-right: 1px solid #e0e0e0;
+}
+
+.sidebar img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.sidebar h2 {
+  font-size: 20px;
+}
+
+.role {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.socials a {
+  color: #2c7a7b;
+  font-size: 20px;
+  margin: 0 8px;
+}
+
+.sidebar nav a {
+  display: block;
+  text-decoration: none;
+  color: #444;
+  padding: 10px;
+  border-radius: 6px;
+  margin-top: 8px;
+}
+
+.sidebar nav a:hover {
+  background: #e9f1ef;
+  color: #2c7a7b;
+}
+
+/* Main Content */
+.content {
+  flex: 1;
+  background: #f4f6f8;
+  padding: 60px;
+}
+
+/* Hero */
+.hero {
+  background: #6fa29a;
+  padding: 60px;
+  border-radius: 12px;
+  max-width: 900px;
+  color: #ffffff;
+  margin-bottom: 60px;
+}
+
+.hero h1 {
+  font-size: 42px;
+}
+
+.hero span {
+  background: #1f7a6d;
+  padding: 4px 10px;
+  border-radius: 4px;
+}
+
+.hero h3 {
+  margin: 15px 0;
+  font-weight: 400;
+}
+
+.hero p {
+  line-height: 1.7;
+}
+
+/* Buttons */
+.buttons {
+  margin-top: 25px;
+}
+
+.btn {
+  text-decoration: none;
+  padding: 12px 22px;
+  border-radius: 6px;
+  border: 1px solid #ffffff;
+  color: #ffffff;
+  margin-right: 12px;
+}
+
+.btn.primary {
+  background: #ffffff;
+  color: #1f7a6d;
+  font-weight: 600;
+}
+
+/* Sections */
+.section {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 12px;
+  margin-bottom: 40px;
+}
+
+.section h2 {
+  color: #1f7a6d;
+  margin-bottom: 15px;
+}
+
+.section p {
+  line-height: 1.7;
+  color: #555;
+}
+
+/* Skills */
+.skills span {
+  display: inline-block;
+  background: #e9f1ef;
+  color: #1f7a6d;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+  margin: 6px 8px 0 0;
+}
+
+/* Projects */
+.project {
+  margin-bottom: 25px;
+}
+
+.project h3 {
+  color: #333;
+  margin-bottom: 6px;
+}
+
+.project p {
+  color: #666;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .layout {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #e0e0e0;
+  }
+
+  .content {
+    padding: 30px 20px;
+  }
+
+  .hero {
+    padding: 40px 25px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+}
+/* Skill Images Size */
+.skill-item img {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+}
